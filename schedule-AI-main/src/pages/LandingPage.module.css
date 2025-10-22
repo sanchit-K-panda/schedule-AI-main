@@ -1,0 +1,72 @@
+.landingContainer {
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero {
+  text-align: center;
+  margin-top: 60px;
+  margin-bottom: 40px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #2d3a4b;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #4f5d75;
+}
+
+.loginOptions {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.loginCard {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(44, 62, 80, 0.08);
+  padding: 2rem 1.5rem;
+  min-width: 220px;
+  max-width: 260px;
+  text-align: center;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.loginCard:hover {
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.18);
+}
+
+.loginCard h2 {
+  margin-bottom: 0.5rem;
+  color: #2d3a4b;
+}
+
+.loginCard p {
+  color: #6c7a89;
+  margin-bottom: 1.2rem;
+}
+
+.loginCard button {
+  padding: 0.6rem 1.2rem;
+  background: #3867d6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.loginCard button:hover {
+  background: #265fa3;
+}
